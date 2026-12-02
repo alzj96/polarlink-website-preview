@@ -22,7 +22,7 @@
   --card-width:410px;
   grid-template-columns:minmax(0,1.06fr) minmax(434px,.94fr);
 }
-.hero-grid > .biz-stage{padding-inline:12px;margin-inline:0;}
+.hero-grid > .biz-stage{padding-inline:12px;margin-inline:0;grid-template-columns:minmax(0,1fr);}
 .biz-stage .bizcard{width:var(--card-width,410px);max-width:100%;justify-self:center;padding:26px;}
 .bizcard .co{font-size:15px;}
 .bizcard .name{font-size:40px;}
@@ -344,3 +344,10 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:0}
 
 /* The surrounding sections own the dividers for this module. */
 #association-shared-flow > .module{border-block:0}
+
+
+/* Keep the mobile document on the vertical axis without disabling pinch zoom. */
+@media (max-width: 700px), (hover: none) and (pointer: coarse) {
+ html,body{overflow-x:clip;overscroll-behavior-x:none}
+ body{touch-action:pan-y pinch-zoom}
+}
