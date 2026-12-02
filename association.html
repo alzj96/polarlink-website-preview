@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="description" content="协会管理软件的组织会员、活动报名、证书、财务与信息发布。"><meta name="theme-color" content="#faf8f4"><title>星络协会｜北辰星络</title><link rel="stylesheet" href="site.css?v=layout2"><style>  .pm-screen{ width:100%; height:100%; border-radius:42px; overflow:hidden; background:#fff; position:relative; display:flex; flex-direction:column; }
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="description" content="协会管理软件的组织会员、活动报名、证书、财务与信息发布。"><meta name="theme-color" content="#faf8f4"><title>星络协会｜北辰星络</title><link rel="stylesheet" href="site.css?v=polarlink-blue"><style>  .pm-screen{ width:100%; height:100%; border-radius:42px; overflow:hidden; background:#fff; position:relative; display:flex; flex-direction:column; }
   .pm-status{ display:flex; justify-content:space-between; align-items:center; padding:16px 22px 4px; font-size:16px; font-weight:700; flex:none; position:relative; z-index:3; }
   .pm-hero>.pm-status{ margin:0 -22px; }
   .pm-status .pm-icons{ display:flex; align-items:center; gap:6px; }
@@ -12,44 +12,44 @@
   .pm-slogan2{ display:inline-block; margin-top:8px; padding:4px 12px; border-radius:7px; background:#fff; color:var(--brand); font-weight:900; font-size:23px; }
   .pm-nav{ display:flex; flex-direction:column; background:linear-gradient(180deg,#FFFFFF 0%,#f0ece4 100%); flex:none; }
   .pm-nav-row{ position:relative; display:flex; align-items:center; padding:8px 16px 12px; }
-  .pm-nav-back{ width:36px; height:36px; border-radius:999px; background:#fff; box-shadow:0 2px 8px rgba(56,38,18,.10); display:grid; place-items:center; }
-  .pm-nav-title{ position:absolute; left:0; right:0; text-align:center; font-size:17px; font-weight:700; color:#232322; letter-spacing:.04em; pointer-events:none; }
+  .pm-nav-back{ width:36px; height:36px; border-radius:999px; background:#fff; box-shadow:0 2px 8px rgba(26,53,107,.10); display:grid; place-items:center; }
+  .pm-nav-title{ position:absolute; left:0; right:0; text-align:center; font-size:17px; font-weight:700; color:#24334e; letter-spacing:.04em; pointer-events:none; }
   .pm-sheet{ flex:1; background:var(--bg); border-radius:26px 26px 0 0; margin-top:-30px; padding:24px 20px 20px; overflow:hidden; position:relative; z-index:2; }
   /* home screen — matches real app (login card + tip + frameless 8-icon grid) */
   .pm-home{ flex:1; background:#f0ece4; border-radius:0; margin-top:0; padding:0 16px 16px; overflow:visible; position:relative; z-index:2; }
-  .pm-login{ background:#fff; border-radius:18px; margin-top:-42px; padding:15px; display:flex; align-items:center; gap:13px; box-shadow:0 10px 26px rgba(56,38,18,.12); position:relative; z-index:3; }
+  .pm-login{ background:#fff; border-radius:18px; margin-top:-42px; padding:15px; display:flex; align-items:center; gap:13px; box-shadow:0 10px 26px rgba(26,53,107,.12); position:relative; z-index:3; }
   .pm-login-av{ width:52px; height:52px; border-radius:50%; background:#f0ece4; display:grid; place-items:center; flex:none; }
   .pm-login-av svg{ width:28px; height:28px; }
   .pm-login-tx{ flex:1; min-width:0; }
   .pm-login-tx b{ font-size:19px; color:var(--ink); display:block; }
   .pm-login-tx span{ font-size:12.5px; color:var(--sub); }
   .pm-login-btn{ background:var(--brand-grad); color:#fff; font-size:15px; font-weight:700; padding:11px 20px; border-radius:999px; flex:none; }
-  .pm-tip{ background:#fff; border-radius:16px; margin-top:10px; padding:11px 14px; display:flex; align-items:center; gap:11px; box-shadow:0 6px 16px rgba(56,38,18,.05); }
-  .pm-tip-dot{ width:9px; height:9px; border-radius:50%; border:3px solid #8b612f; flex:none; }
+  .pm-tip{ background:#fff; border-radius:16px; margin-top:10px; padding:11px 14px; display:flex; align-items:center; gap:11px; box-shadow:0 6px 16px rgba(26,53,107,.05); }
+  .pm-tip-dot{ width:9px; height:9px; border-radius:50%; border:3px solid #2c5be0; flex:none; }
   .pm-tip-tx{ flex:1; font-size:13.5px; color:var(--ink2); line-height:1.45; }
-  .pm-tip-tx b{ color:#765127; }
-  .pm-card-svc{ background:#fff; border-radius:18px; margin-top:10px; padding:14px 12px 8px; box-shadow:0 6px 16px rgba(56,38,18,.05); }
+  .pm-tip-tx b{ color:#2047b9; }
+  .pm-card-svc{ background:#fff; border-radius:18px; margin-top:10px; padding:14px 12px 8px; box-shadow:0 6px 16px rgba(26,53,107,.05); }
   .pm-sec-row{ display:flex; align-items:center; justify-content:space-between; margin:2px 6px 14px; }
   .pm-sec2{ font-size:18px; font-weight:800; color:var(--ink); border-left:4px solid var(--brand); padding-left:9px; line-height:1.1; }
   .pm-more{ font-size:13px; color:var(--brand); font-weight:600; }
   .pm-grid8{ display:grid; grid-template-columns:repeat(4,1fr); gap:11px 6px; }
   .pm-sec-row.out{ margin:8px 4px 11px; }
   /* activity card — image banner + green badge + meta (matches HomeActivityList) */
-  .pm-acard{ background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 4px 16px rgba(56,38,18,.07); }
-  .pm-acard-cover{ position:relative; height:76px; display:grid; place-items:center; background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 6px,transparent 6px 12px),linear-gradient(135deg,#f5e9d2,#dbc198); }
+  .pm-acard{ background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 4px 16px rgba(26,53,107,.07); }
+  .pm-acard-cover{ position:relative; height:76px; display:grid; place-items:center; background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 6px,transparent 6px 12px),linear-gradient(135deg,#e8efff,#aac2fa); }
   .pm-acard-cover .lbl{ color:rgba(255,255,255,.7); font-family:ui-monospace,monospace; font-size:10px; letter-spacing:.18em; }
   .pm-acard-badge{ position:absolute; top:11px; right:11px; background:#395c48; color:#fff; padding:4px 11px; border-radius:999px; font-size:11px; font-weight:700; }
   .pm-acard-body{ padding:11px 13px 13px; }
-  .pm-acard-title{ font-size:15px; font-weight:700; color:#232322; }
-  .pm-acard-meta{ display:flex; justify-content:space-between; gap:12px; margin-top:9px; font-size:11.5px; color:#6d6256; }
+  .pm-acard-title{ font-size:15px; font-weight:700; color:#24334e; }
+  .pm-acard-meta{ display:flex; justify-content:space-between; gap:12px; margin-top:9px; font-size:11.5px; color:#52617a; }
   .pm-acard-meta .mi{ display:inline-flex; align-items:center; gap:4px; }
   .pm-acard-meta svg{ flex:none; }
 
   .pm-g8{ display:flex; flex-direction:column; align-items:center; gap:9px; }
   .pm-g8-ic{ width:54px; height:54px; }
   .pm-g8 span{ font-size:14px; font-weight:600; color:var(--ink); }
-  .pm-tabbar{ flex:none; display:flex; background:#fff; border-top:1px solid var(--line); padding:9px 8px 22px; box-shadow:0 -4px 16px rgba(56,38,18,.05); }
-  .pm-tab{ flex:1; display:flex; flex-direction:column; align-items:center; gap:4px; color:#817467; }
+  .pm-tabbar{ flex:none; display:flex; background:#fff; border-top:1px solid var(--line); padding:9px 8px 22px; box-shadow:0 -4px 16px rgba(26,53,107,.05); }
+  .pm-tab{ flex:1; display:flex; flex-direction:column; align-items:center; gap:4px; color:#61718b; }
   .pm-tab.on{ color:var(--brand); }
   .pm-tab svg{ width:25px; height:25px; }
   .pm-tab span{ font-size:11px; font-weight:700; }
@@ -95,46 +95,46 @@
 .pm-login-tx >b { font-size: 16px !important }
 .pm-login-tx >:is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,span,a,em,strong,small,td,th,caption) { font-size: 11px !important }
 .pm-slogan2 { margin: 8px 0px 9px !important }
-.assoc-product-preview{justify-self:center;width:min(100%,368px);min-width:0;--brand:#8b612f;--brand2:#62461f;--brand-grad:linear-gradient(135deg,#8b612f,#62461f);--ink:#232322;--ink2:#59544e;--sub:#6d6256;--card:#fff;--line:#dfd9d0;--bg:#f0ece4}
-.assoc-product-preview .pm-screen{border-radius:28px;height:auto;border:1px solid #e7e1da;box-shadow:0 16px 42px #28272415}
+.assoc-product-preview{justify-self:center;width:min(100%,368px);min-width:0;--brand:#2c5be0;--brand2:#2047b9;--brand-grad:linear-gradient(135deg,#2c5be0,#2047b9);--ink:#24334e;--ink2:#52617a;--sub:#52617a;--card:#fff;--line:#dfd9d0;--bg:#f0ece4}
+.assoc-product-preview .pm-screen{border-radius:28px;height:auto;border:1px solid #dce5f6;box-shadow:0 16px 42px #243e8315}
 .assoc-product-preview .pm-hero{padding-top:22px}
 .assoc-product-preview .pm-switcher{margin-top:0!important;max-width:100%}
 .assoc-product-preview .pm-home{overflow:visible;color:var(--ink)}
 .assoc-product-preview .pm-login-tx{min-width:0}
-.assoc-product-preview .pm-login-tx span,.assoc-product-preview .pm-tip-tx{color:#63574b}
+.assoc-product-preview .pm-login-tx span,.assoc-product-preview .pm-tip-tx{color:#52617a}
 .assoc-product-preview .pm-g8-ic svg{max-width:100%;height:auto}
 .assoc-product-preview .pm-g8{min-width:0;text-align:center}.assoc-product-preview .pm-g8-ic{max-width:100%}
 .assoc-product-preview .pm-tabbar{padding-bottom:12px}
-.assoc-product-preview .pm-tab{color:#6d6256}
+.assoc-product-preview .pm-tab{color:#52617a}
 .assoc-product-preview .pm-tab.on{color:var(--brand);font-weight:700}
 .assoc-product-preview .pm-tab svg{width:20px;height:20px}
 @media(max-width:400px){.assoc-product-preview .pm-hero{padding-inline:16px}.assoc-product-preview .pm-home{padding-inline:10px}.assoc-product-preview .pm-grid8{column-gap:4px}.assoc-product-preview .pm-g8 span{font-size:12px}.assoc-product-preview .pm-login{gap:6px}.assoc-product-preview .pm-login-btn{flex-shrink:0}}
 
 .assoc-product-preview .pm-screen,.assoc-product-preview .pm-login,.assoc-product-preview .pm-tip,.assoc-product-preview .pm-card-svc,.assoc-product-preview .pm-acard,.assoc-product-preview .pm-tabbar{background:var(--paper)}
 </style><style>
-.product-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.product-jumps a{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px;line-height:1.45;color:var(--soft);background:var(--paper)}.product-jumps a:hover,.product-jumps a:focus-visible{color:var(--gold);border-color:currentColor}
+.product-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.product-jumps a{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px;line-height:1.45;color:var(--soft);background:var(--paper)}.product-jumps a:hover,.product-jumps a:focus-visible{color:var(--accent);border-color:currentColor}
 .product-chapter{scroll-margin-top:110px}.product-chapter .secsup p{margin-top:10px;max-width:40em}.product-chapter .detail-tile h3{margin-top:0}
 .product-faq{max-width:780px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding-inline:18px}.product-faq details+details{border-top:1px solid var(--line)}.product-faq summary{padding:14px 0;font-weight:650;cursor:pointer}.product-faq p{padding:0 0 16px;color:var(--soft)}
 @media(max-width:480px){.product-jumps a{font-size:13px}.product-chapter .detail-tile{min-height:0}.product-faq{padding-inline:14px}.product-chapter{scroll-margin-top:130px}}
 </style></head><body>
-<a class="skip" href="#main">跳到主要内容</a><header class="header"><div class="wrap headerinner"><a class="brand" href="index.html" aria-label="北辰星络，返回首页"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#232322"/><circle cx="50" cy="50" r="42" fill="none" stroke="#c79c6d" opacity=".4"/><path d="M50 11Q56 45 89 50Q56 55 50 89Q44 55 11 50Q44 45 50 11Z" fill="#c79c6d"/></svg>北辰星络 <span class="brand-en">POLARLINK</span></a><nav class="nav" aria-label="主要导航"><a href="index.html">首页</a><a href="cards.html">星络名片</a><a href="association.html" aria-current="page">星络协会</a><a href="apps.html">行业小应用</a></nav><a class="pill head-cta" href="index.html#contact">联系星络</a></div></header><main id="main"><section class="detail-hero"><div class="wrap"><nav class="breadcrumb" aria-label="当前位置"><a href="index.html">← 首页</a> <span aria-hidden="true">／</span> <span>星络协会</span></nav><div class="hero-grid"><div><div class="kicker">02 · 星络协会</div><h1>星络协会管理软件</h1><p class="lede">让会员在小程序里入会、报名、交会费、查证书；秘书处用管理后台审核申请、维护会员档案和处理财务。</p><div class="hero-actions"><a class="pill" href="#features">查看协会功能 <span aria-hidden="true">↗</span></a></div><nav class="product-jumps" aria-label="本页内容"><a href="#features">主要功能</a><a href="#membership">入会与会员</a><a href="#operations">活动与财务</a><a href="#roles">会员端与管理端</a><a href="#questions">常见问题</a></nav></div><div class="assoc-product-preview" aria-label="星络协会管理软件会员端首页预览，演示数据"><div class="pm-screen"><div class="pm-hero">
+<a class="skip" href="#main">跳到主要内容</a><header class="header"><div class="wrap headerinner"><a class="brand" href="index.html" aria-label="北辰星络，返回首页"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#2c5be0"/><circle cx="50" cy="50" r="42" fill="none" stroke="#fff" opacity=".4"/><path d="M50 11Q56 45 89 50Q56 55 50 89Q44 55 11 50Q44 45 50 11Z" fill="#fff"/></svg>北辰星络 <span class="brand-en">POLARLINK</span></a><nav class="nav" aria-label="主要导航"><a href="index.html">首页</a><a href="cards.html">星络名片</a><a href="association.html" aria-current="page">星络协会</a><a href="apps.html">行业小应用</a></nav><a class="pill head-cta" href="index.html#contact">联系星络</a></div></header><main id="main"><section class="detail-hero"><div class="wrap"><nav class="breadcrumb" aria-label="当前位置"><a href="index.html">← 首页</a> <span aria-hidden="true">／</span> <span>星络协会</span></nav><div class="hero-grid"><div><div class="kicker">02 · 星络协会</div><h1>星络协会管理软件</h1><p class="lede">让会员在小程序里入会、报名、交会费、查证书；秘书处用管理后台审核申请、维护会员档案和处理财务。</p><div class="hero-actions"><a class="pill" href="#features">查看协会功能 <span aria-hidden="true">↗</span></a></div><nav class="product-jumps" aria-label="本页内容"><a href="#features">主要功能</a><a href="#membership">入会与会员</a><a href="#operations">活动与财务</a><a href="#roles">会员端与管理端</a><a href="#questions">常见问题</a></nav></div><div class="assoc-product-preview" aria-label="星络协会管理软件会员端首页预览，演示数据"><div class="pm-screen"><div class="pm-hero">
     <div class="pm-hero-decor"></div>
     
     <div class="pm-switcher">
       <span class="pm-logo"><svg viewBox="0 0 80 80" width="78%" height="78%" preserveAspectRatio="xMidYMid meet" style="display:block">
-    <line x1="40" y1="40" x2="40" y2="14" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="40" y1="40" x2="62.52" y2="27" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="40" y1="40" x2="62.52" y2="53" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="40" y1="40" x2="40" y2="66" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="40" y1="40" x2="17.48" y2="53" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="40" y1="40" x2="17.48" y2="27" stroke="#8b612f" stroke-width="2.2" stroke-linecap="round"/>
-    <circle cx="40" cy="14" r="5" fill="#8b612f"/>
-    <circle cx="62.52" cy="27" r="5" fill="#8b612f"/>
-    <circle cx="62.52" cy="53" r="5" fill="#8b612f"/>
-    <circle cx="40" cy="66" r="5" fill="#8b612f"/>
-    <circle cx="17.48" cy="53" r="5" fill="#8b612f"/>
-    <circle cx="17.48" cy="27" r="5" fill="#8b612f"/>
-    <circle cx="40" cy="40" r="8.5" fill="#8b612f"/>
+    <line x1="40" y1="40" x2="40" y2="14" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="40" x2="62.52" y2="27" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="40" x2="62.52" y2="53" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="40" x2="40" y2="66" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="40" x2="17.48" y2="53" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="40" y1="40" x2="17.48" y2="27" stroke="#2c5be0" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="40" cy="14" r="5" fill="#2c5be0"/>
+    <circle cx="62.52" cy="27" r="5" fill="#2c5be0"/>
+    <circle cx="62.52" cy="53" r="5" fill="#2c5be0"/>
+    <circle cx="40" cy="66" r="5" fill="#2c5be0"/>
+    <circle cx="17.48" cy="53" r="5" fill="#2c5be0"/>
+    <circle cx="17.48" cy="27" r="5" fill="#2c5be0"/>
+    <circle cx="40" cy="40" r="8.5" fill="#2c5be0"/>
   </svg></span>
       <span class="pm-assoc">星络企业家协会</span>
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
@@ -142,14 +142,14 @@
     <div class="pm-slogan"><div class="pm-slogan1">一站协会</div><div class="pm-slogan2">全程在线</div></div>
   </div><div class="pm-home">
     <div class="pm-login">
-      <div class="pm-login-av"><svg viewBox="0 0 24 24" fill="none" stroke="#817567" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+      <div class="pm-login-av"><svg viewBox="0 0 24 24" fill="none" stroke="#61718b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
       <div class="pm-login-tx"><b>立即登录</b><span>登录后查看会员权益与个人待办</span></div>
       <div class="pm-login-btn">登 录</div>
     </div>
     <div class="pm-tip">
       <span class="pm-tip-dot"></span>
       <div class="pm-tip-tx"><b>温馨提示：</b>登录后可查看个人待办、入会进度与会员权益</div>
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#9f8e77" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#7289b5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
     </div>
     <div class="pm-card-svc">
       <div class="pm-sec-row"><span class="pm-sec2">协会服务</span><span class="pm-more">查看更多 ›</span></div>
@@ -163,9 +163,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="ilfoq1fg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f8e8dd" />
-        <stop offset="55%" stop-color="#e5bea6" />
-        <stop offset="100%" stop-color="#b77d65" />
+        <stop offset="0%" stop-color="#edf3ff" />
+        <stop offset="55%" stop-color="#afc7fb" />
+        <stop offset="100%" stop-color="#4f77ce" />
       </linearGradient>
     </defs>
     <g filter="url(#ilfoq1fs)">
@@ -181,9 +181,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="i633hq7g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f1e9d1" />
-        <stop offset="55%" stop-color="#dac18c" />
-        <stop offset="100%" stop-color="#95703a" />
+        <stop offset="0%" stop-color="#e8f0ff" />
+        <stop offset="55%" stop-color="#a7c0f5" />
+        <stop offset="100%" stop-color="#4d71c3" />
       </linearGradient>
     </defs>
     <g filter="url(#i633hq7s)">
@@ -201,9 +201,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="i7tm3qvg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f8edd8" />
-        <stop offset="55%" stop-color="#dfc598" />
-        <stop offset="100%" stop-color="#a57439" />
+        <stop offset="0%" stop-color="#edf3ff" />
+        <stop offset="55%" stop-color="#b4c8f8" />
+        <stop offset="100%" stop-color="#5275c6" />
       </linearGradient>
     </defs>
     <g filter="url(#i7tm3qvs)">
@@ -226,9 +226,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="i15clnpg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f2e8d9" />
-        <stop offset="55%" stop-color="#d9c1a5" />
-        <stop offset="100%" stop-color="#987b5a" />
+        <stop offset="0%" stop-color="#eaf1ff" />
+        <stop offset="55%" stop-color="#adc4f4" />
+        <stop offset="100%" stop-color="#5277c8" />
       </linearGradient>
     </defs>
     <g filter="url(#i15clnps)">
@@ -251,9 +251,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="inthqjeg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#eee8df" />
-        <stop offset="55%" stop-color="#d4c5b0" />
-        <stop offset="100%" stop-color="#8c7861" />
+        <stop offset="0%" stop-color="#edf3ff" />
+        <stop offset="55%" stop-color="#b9cef8" />
+        <stop offset="100%" stop-color="#5c80ca" />
       </linearGradient>
     </defs>
     <g filter="url(#inthqjes)">
@@ -275,9 +275,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="iqc38gxg" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f7ecd6" />
-        <stop offset="55%" stop-color="#dec59a" />
-        <stop offset="100%" stop-color="#a77e4a" />
+        <stop offset="0%" stop-color="#eef3ff" />
+        <stop offset="55%" stop-color="#b4c7f3" />
+        <stop offset="100%" stop-color="#5476c4" />
       </linearGradient>
     </defs>
     <g filter="url(#iqc38gxs)">
@@ -298,9 +298,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="i1ym6g2g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f6e9dc" />
-        <stop offset="55%" stop-color="#debea1" />
-        <stop offset="100%" stop-color="#ad8262" />
+        <stop offset="0%" stop-color="#edf3ff" />
+        <stop offset="55%" stop-color="#b5cafa" />
+        <stop offset="100%" stop-color="#5376ce" />
       </linearGradient>
     </defs>
     <g filter="url(#i1ym6g2s)">
@@ -320,9 +320,9 @@
         <feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
       <linearGradient id="i2l0xb1g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#f8ecd2" />
-        <stop offset="55%" stop-color="#e5c891" />
-        <stop offset="100%" stop-color="#a47837" />
+        <stop offset="0%" stop-color="#edf3ff" />
+        <stop offset="55%" stop-color="#b5cafa" />
+        <stop offset="100%" stop-color="#5275c6" />
       </linearGradient>
     </defs>
     <g filter="url(#i2l0xb1s)">
