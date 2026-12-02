@@ -318,3 +318,13 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:1px solid #354d83}
  .brand .polarlink-logo img{filter:brightness(0) saturate(100%) invert(29%) sepia(93%) saturate(2470%) hue-rotate(220deg) brightness(91%) contrast(91%)}
 }
 @media(max-width:700px){.brand .polarlink-logo{width:118px}.ft-brand .polarlink-logo{width:124px}}
+
+/* Qichi-inspired text return. */
+.detail-back{margin:0 0 22px}
+.detail-back a,.detail-back-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--soft);font-size:13px;letter-spacing:.05em;transition:color .2s}
+.detail-back a:hover,.detail-back-link:hover,.detail-back a:focus-visible,.detail-back-link:focus-visible{color:var(--accent-strong)}
+.detail-back a span,.detail-back-link span{transition:transform .2s}
+.detail-back a:hover span,.detail-back-link:hover span{transform:translateX(-3px)}
+.products-footer{padding-block:12px}
+@media(max-width:700px){.detail-back{margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.detail-back a,.detail-back-link,.detail-back a span,.detail-back-link span{transition:none;transform:none}}
