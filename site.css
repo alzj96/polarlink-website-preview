@@ -348,6 +348,7 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:0}
 
 /* Keep the mobile document on the vertical axis without disabling pinch zoom. */
 @media (max-width: 700px), (hover: none) and (pointer: coarse) {
- html,body{overflow-x:clip;overscroll-behavior-x:none}
- body{touch-action:pan-y pinch-zoom}
+ html{background:var(--bg);overflow-x:hidden;overscroll-behavior-x:none}
+ body{overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+ .preview-open{scrollbar-gutter:auto}
 }
