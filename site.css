@@ -166,7 +166,6 @@ footer.ft{background:#f3f0e9;color:var(--soft);border-top:1px solid var(--line)}
 .scene-story li:before{content:counter(steps,decimal-leading-zero);grid-row:span 2;color:var(--accent);font-weight:700}
 .scene-story li span{color:var(--soft);font-size:14px}
 .assoc-product-preview{transform:translateY(-5px)}
-.assoc-product-preview .pm-login,.assoc-product-preview .pm-card-svc{box-shadow:0 7px 18px #1a356b20}
 .restored-cta{text-align:center;padding:clamp(68px,8vw,120px) 0;background:#f0f3fa;border-top:1px solid var(--line)}
 .restored-cta h2{font-size:clamp(30px,5vw,54px);line-height:1.18}.restored-cta p{color:var(--soft);margin:20px auto 30px;max-width:38em}
 .restored-contact{background:#152c62;color:#f6f8ff;padding:clamp(54px,7vw,98px) 0}
@@ -303,3 +302,19 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:1px solid #354d83}
 .consultation-box h3{font-size:19px}.consultation-box p{font-size:14px;margin:6px 0 14px;color:#4f5f79}
 .consultation-box .pill:hover{color:#fff;text-decoration:none}
 @media(min-width:901px){.product-original .chat-hit:nth-last-child(2){margin-right:12px;transform:translateY(-2px)}.product-original .chat-hit:last-child{margin-left:12px}.product-original .chat-hit{max-width:100%}}
+
+/* One original Polarlink artwork, tinted to fit each surface. */
+.brand{--polarlink-logo-fill:var(--accent)}
+.ft-brand{--polarlink-logo-fill:#fff}
+.polarlink-logo{position:relative;display:block;flex:none;width:132px;aspect-ratio:330/95}
+.brand .polarlink-logo img,.ft-brand .polarlink-logo img{display:block;width:100%;height:auto;opacity:1}
+@supports ((mask-image:url("footer-brand.webp")) or (-webkit-mask-image:url("footer-brand.webp"))){
+ .brand .polarlink-logo img,.ft-brand .polarlink-logo img{opacity:0}
+ .polarlink-logo::after{content:"";position:absolute;inset:0;background:var(--polarlink-logo-fill);
+   -webkit-mask:url("footer-brand.webp") center/contain no-repeat;mask:url("footer-brand.webp") center/contain no-repeat;pointer-events:none}
+}
+@supports not ((mask-image:url("footer-brand.webp")) or (-webkit-mask-image:url("footer-brand.webp"))){
+ .ft-brand .polarlink-logo img{filter:brightness(0) invert(1)}
+ .brand .polarlink-logo img{filter:brightness(0) saturate(100%) invert(29%) sepia(93%) saturate(2470%) hue-rotate(220deg) brightness(91%) contrast(91%)}
+}
+@media(max-width:700px){.brand .polarlink-logo{width:118px}.ft-brand .polarlink-logo{width:124px}}
