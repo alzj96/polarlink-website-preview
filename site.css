@@ -341,3 +341,6 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:0}
  .mini-code-dialog .try-shell{max-height:94dvh}
  .mini-code-content{padding-bottom:max(24px,env(safe-area-inset-bottom))}
 }
+
+/* The surrounding sections own the dividers for this module. */
+#association-shared-flow > .module{border-block:0}
