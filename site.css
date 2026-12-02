@@ -328,3 +328,16 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:0}
 .detail-back a:hover span,.detail-back-link:hover span{transform:translateX(-3px)}
 @media(max-width:700px){.detail-back{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){.detail-back a,.detail-back-link,.detail-back a span,.detail-back-link span{transition:none;transform:none}}
+
+/* The mini-program code uses the same dialog header and mobile sheet. */
+.try-dialog.mini-code-dialog{width:min(390px,calc(100% - 36px));background:#fff}
+.mini-code-dialog .try-shell{height:auto;grid-template-rows:auto minmax(0,1fr);max-height:calc(100dvh - 48px)}
+.mini-code-dialog .try-top{border-bottom:0}
+.mini-code-content{display:grid;justify-items:center;gap:12px;padding:4px 24px 24px;text-align:center}
+.mini-code-content img{display:block;width:min(100%,248px);height:auto;aspect-ratio:1;background:#fff}
+.mini-code-content p{font-size:14px;line-height:1.55;color:var(--soft)}
+@media(max-width:700px){
+ .try-dialog.mini-code-dialog{width:100%}
+ .mini-code-dialog .try-shell{max-height:94dvh}
+ .mini-code-content{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+}
