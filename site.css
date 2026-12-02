@@ -182,7 +182,8 @@ footer.ft{background:#f3f0e9;color:var(--soft);border-top:1px solid var(--line)}
 .qr-card{padding:20px;background:#fff;display:flex;flex-direction:column;align-items:center;border-radius:6px}
 .qr-card img{width:min(190px,52vw);height:auto}.qr-card .cap{margin-top:12px;color:#263b61;font-size:13px}
 .qr-hint{text-align:center;color:#c7d7f4;font-size:14px}.qr-hint b{color:#e2ebff}
-footer.ft{background:#102452;color:#cbd8f0;border-top:1px solid #354d83}
+/* The background transition already separates Contact Us from the footer. */
+footer.ft{background:#102452;color:#cbd8f0;border-top:0}
 .ft-brand img{opacity:1}.ft-brand::after{content:none}.ft a:hover{color:#fff}
 .product-original .sec-pad{padding:110px 0}
 .product-original .sec-head{max-width:640px}
@@ -325,6 +326,5 @@ footer.ft{background:#102452;color:#cbd8f0;border-top:1px solid #354d83}
 .detail-back a:hover,.detail-back-link:hover,.detail-back a:focus-visible,.detail-back-link:focus-visible{color:var(--accent-strong)}
 .detail-back a span,.detail-back-link span{transition:transform .2s}
 .detail-back a:hover span,.detail-back-link:hover span{transform:translateX(-3px)}
-.products-footer{padding-block:12px}
 @media(max-width:700px){.detail-back{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){.detail-back a,.detail-back-link,.detail-back a span,.detail-back-link span{transition:none;transform:none}}
